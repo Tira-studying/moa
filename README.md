@@ -27,6 +27,8 @@
 
 화면의 가맹점·금액은 `manage.py demo`로 만든 가상 데이터입니다.
 
+[English quick start](docs/QUICKSTART_EN.md) · [기여 안내](CONTRIBUTING.md)
+
 ## 빠른 시작 — 가상 데이터로 둘러보기
 
 실제 명세서 없이 3분이면 화면을 볼 수 있습니다. Python 3.12 이상이 필요합니다.
